@@ -60,7 +60,7 @@ SyncForge
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/SyncForge.git
+git clone https://github.com/GTanubhav/SyncForge.git
 cd SyncForge
 ```
 
@@ -100,7 +100,7 @@ npm start
 Open your browser and visit
 
 ```
-http://localhost:3000
+http://localhost:5173
 ```
 
 ---
